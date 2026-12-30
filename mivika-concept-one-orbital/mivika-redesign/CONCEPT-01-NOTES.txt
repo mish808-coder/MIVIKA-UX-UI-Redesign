@@ -1,0 +1,7 @@
+MIVIKA CONCEPT 01 — ORBITAL IMAGE DECK
+
+Hero: five product and people photographs rotate around an invisible vertical axis. The spine is not drawn; perspective and 3D transforms create the orbit. The active card moves forward, cards float subtly, and arrows/click/swipe advance the deck. Large low-contrast MG lettering sits behind the composition.
+
+Division cards: oversized 01/02/03 numerals sit over relevant product imagery (macadamia, roses, avocado).
+
+To change imagery, replace the files in assets/ and keep the same filenames or update app.js.

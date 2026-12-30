@@ -1,0 +1,31 @@
+MIVIKA FLOATING IMAGE DECK
+
+The homepage hero now uses a five-photo interactive deck.
+
+Interactions:
+- Cards gently bob at slightly different timings.
+- Cards sit in a layered, tilted arrangement.
+- Hover or keyboard focus brings a card forward.
+- Click any card to make it the lead card.
+- Previous/next arrows cycle through the deck.
+- The deck gently advances every 4.8 seconds while idle.
+- Hover pauses automatic cycling.
+- Touch users can swipe left/right.
+- Reduced-motion preferences disable the bobbing and automatic movement.
+
+Replace these files in assets/ to use your own approved photography:
+- hero-produce.png
+- grower-editorial-placeholder.jpg
+- deck-avocado.jpg
+- deck-roses.jpg
+- deck-macadamia.jpg
+
+The deck uses the existing hero still-life crop variants for avocado, roses and macadamia. Replace those with separate original photographs when available. Keep the same filenames to avoid editing app.js.
+
+Code locations:
+- index.html: shared website shell
+- app.js: home hero deck markup and interaction logic
+- styles.css: deck layout, card positions, hover, bobbing and responsive behaviour
+
+To change the automatic cycle interval, edit 4800 in app.js (milliseconds).
+To disable auto-cycling, remove or comment out the setInterval line in restart().

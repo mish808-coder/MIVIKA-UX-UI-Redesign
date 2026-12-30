@@ -1,0 +1,9 @@
+MIVIKA CONCEPT 02 — COLLAGE MONOGRAM
+
+Hero: the large MG monogram is filled with a clipped collage assembled from Mivika product imagery. The layered photo deck stays tactile and interactive but does not auto-whirl; users can click or use arrows/swipe to bring a photograph forward.
+
+Palette: electric blue remains the interface anchor, with accents pulled from the products: avocado green, rose red, macadamia brown and coconut cream.
+
+Division cards: oversized numbers are paired with cropped product photography at the bottom.
+
+To change the collage, replace assets/mg-collage.jpg. To change the deck, update the image paths in app.js.
